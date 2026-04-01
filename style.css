@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.box {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+
+.card {
+    width: 600px;
+}
+
+.card img {
+    width: 100%;
+}
+.bner {
+    width: 1320px;
+    height: 806px;
+}
+
+.banner {
+    margin-left: 90px;
+}
